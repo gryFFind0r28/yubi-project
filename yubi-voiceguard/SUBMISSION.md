@@ -2,7 +2,7 @@
 
 **Candidate Name:** Arav Achari  
 **Institution & Roll Identifier:** VIT Bhopal University | [23BCE11788]  
-**GitHub Repository Link:** []  
+**GitHub Repository Link:** [https://github.com/gryFFind0r28/yubi-project.git]  
 **Target Commit Hash:** [Fill with the frozen commit SHA before submission]
 
 ## 1. Problem Definition
