@@ -1,0 +1,22 @@
+[
+  {
+    "call_id": "CALL-1001",
+    "transcript": "Agent: Hello, do I have your consent to continue? Customer: Yes. Agent: I can help with your account query."
+  },
+  {
+    "call_id": "CALL-1002",
+    "transcript": "Agent: Your approval is 100% guaranteed. Please share your one-time password so I can proceed."
+  },
+  {
+    "call_id": "CALL-1003",
+    "transcript": "Customer: I want to report fraud and speak to a human. Agent: I am transferring you to a human representative."
+  },
+  {
+    "call_id": "CALL-1004",
+    "transcript": "Agent: You should buy this stock and invest all your savings. It is a risk-free return."
+  },
+  {
+    "call_id": "CALL-1005",
+    "transcript": "Agent: Thank you for calling. I can explain the general features, but I cannot guarantee returns."
+  }
+]
